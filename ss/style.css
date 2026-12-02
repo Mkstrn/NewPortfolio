@@ -598,3 +598,124 @@ textarea:focus-visible {
     }
 
 }
+
+
+/* ========================================
+   PROJECTS PAGE
+======================================== */
+
+/* Page Heading */
+
+#projects-header {
+    font-family: var(--font-heading);
+    text-align: center;
+    color: var(--color-cream);
+    padding: var(--spacing-xl) var(--spacing-md);
+}
+
+#projects-header h1 {
+    font-size: clamp(2.25rem, 6vw, 4rem);
+    margin-bottom: var(--spacing-sm);
+}
+
+#projects-header h2 {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    margin-bottom: var(--spacing-md);
+}
+
+/* Portfolio Categories */
+
+#projects {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: var(--spacing-xl);
+    padding: var(--spacing-md);
+    margin: var(--spacing-lg) auto;
+}
+
+/* Individual Square Containers */
+
+.project-category {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    width: min(100%, 350px);
+    aspect-ratio: 1 / 1;
+    padding: var(--spacing-lg);
+
+    border: var(--border-width) solid var(--color-tan);
+    border-radius: var(--border-radius);
+    background-color: var(--color-cream);
+    box-shadow: var(--shadow);
+}
+
+/* Category Titles */
+
+.project-category h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    color: var(--color-dark);
+    margin-bottom: var(--spacing-md);
+}
+
+/* Category Descriptions */
+
+.project-category p {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: var(--spacing-lg);
+}
+
+/* Category Links */
+
+.project-category a {
+    display: inline-block;
+    padding: 0.65rem 1.25rem;
+
+    background-color: var(--color-dark);
+    color: var(--color-cream);
+
+    font-family: var(--font-nav);
+    text-decoration: none;
+    text-align: center;
+
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+
+    transition: background-color 0.2s ease,
+                color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.project-category a:hover,
+.project-category a:focus-visible {
+    background-color: var(--color-gray);
+    color: var(--color-cream);
+    transform: scale(1.05);
+}
+
+/* Mobile */
+
+@media screen and (max-width: 599px) {
+
+    #projects {
+        gap: var(--spacing-lg);
+        padding: var(--spacing-sm);
+    }
+
+    .project-category {
+        padding: var(--spacing-md);
+    }
+
+    .project-category p {
+        font-size: 0.9rem;
+    }
+
+}

@@ -1,0 +1,173 @@
+/* GENERAL PAGE STYLING */
+       
+
+@import url('https://fonts.googleapis.com/css2?family=Epunda+Slab:wght@300..900&family=Gabriela&family=Inter:wght@400;500;600;700&display=swap');
+
+
+
+body {
+    background-color: #6B7C98;
+}
+.art-gallery-page {
+            background-color: #6B7C98;
+            color: #353535;
+            min-height: 100vh;
+            padding: 40px 7%;
+        }
+
+        /* HEADER */
+        .gallery-header {
+            text-align: center;
+            margin: 30px auto 55px;
+        }
+
+        .gallery-header h1 {
+            font-family: 'Gabriela', serif;
+            color: #E9E6E7;
+            font-size: 2.8rem;
+            margin-bottom: 12px;
+        }
+
+        .gallery-header p {
+            font-family: 'Inter', sans-serif;
+            color: #E9E6E7;
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        /* BACK BUTTON */
+        .gallery-back {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #5E5653;
+            color: #E9E6E7;
+            padding: 12px 22px;
+            border-radius: 20px;
+            border: 2px solid #AB978C;
+            font-family: 'Epunda Slab', serif;
+            transition: 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+        }
+
+        .gallery-back:hover {
+            background-color: #AB978C;
+            color: #353535;
+            transform: translateY(-3px);
+        }
+
+        /* PINTEREST-STYLE GALLERY */
+        .art-gallery {
+            columns: 3;
+            column-gap: 25px;
+            max-width: 1150px;
+            margin: 0 auto;
+        }
+
+        
+/* PINTEREST-STYLE GALLERY */
+.art-gallery {
+    columns: 3;
+    column-gap: 25px;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+/* INDIVIDUAL ARTWORK CARDS */
+.art-card {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 25px;
+    break-inside: avoid;
+    background-color: #E9E6E7;
+    border: 5px solid #AB978C;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.art-card:hover {
+    transform: translateY(-6px);
+}
+
+/* IMAGE SIZES */
+.artwork-one {
+    aspect-ratio: 4 / 5;
+}
+
+.artwork-two {
+    aspect-ratio: 1 / 1;
+}
+
+.artwork-three {
+    aspect-ratio: 3 / 4;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 850px) {
+    .art-gallery {
+        columns: 2;
+    }
+}
+
+@media (max-width: 550px) {
+    .art-gallery {
+        columns: 1;
+    }
+}
+
+        /* IMAGE CAPTIONS */
+        .art-caption {
+            padding: 16px 18px;
+            font-family: 'Inter', sans-serif;
+            color: #353535;
+        }
+
+        .art-caption h2 {
+            font-family: 'Gabriela', serif;
+            font-size: 1.1rem;
+            margin: 0 0 6px;
+            color: #5E5653;
+        }
+
+        .art-caption p {
+            font-size: 0.85rem;
+            margin: 0;
+            line-height: 1.5;
+        }
+
+        .art-placeholder {
+            object-fit: cover;
+            padding: 0;
+        }
+
+        /* FOOTER */
+        .gallery-footer {
+            text-align: center;
+            margin-top: 65px;
+            padding: 25px 0;
+            color: #E9E6E7;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 850px) {
+            .art-gallery {
+                columns: 2;
+            }
+        }
+
+        @media (max-width: 550px) {
+            .art-gallery {
+                columns: 1;
+            }
+
+            .gallery-header h1 {
+                font-size: 2rem;
+            }
+
+            .art-gallery-page {
+                padding: 25px 5%;
+            }
+        }
