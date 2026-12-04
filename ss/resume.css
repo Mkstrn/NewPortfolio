@@ -19,6 +19,7 @@
     --color-cream: #E9E6E7;
     --color-tan: #AB978C;
     --color-text: #353535;
+    --color-paper-alt: #EEF0F2;
 
     /* Fonts */
     --font-heading: 'Gabriela', serif;
@@ -55,7 +56,7 @@ html {
 body {
     margin: 0;
     padding: 0;
-    background-color: var(--color-blue);
+    background-color: var(--color-paper-alt);
     color: var(--color-text);
     font-family: var(--font-body);
     font-size: 1rem;
@@ -86,62 +87,62 @@ p {
    4. NAVIGATION
 ======================================== */
 
-nav {
+.site-nav {
     position: sticky;
     top: 0;
     z-index: 100;
-}
-
-nav ul {
     display: flex;
-    flex-direction: row;
     align-items: center;
-    justify-content: flex-start;
-    gap: var(--spacing-xs);
+    justify-content: space-between;
+    gap: var(--spacing-lg);
+    padding: 0.85rem clamp(1rem, 5vw, 4rem);
     background-color: var(--color-dark);
-    margin: 0;
-    padding: var(--spacing-sm);
-    list-style: none;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
 }
 
-nav ul li {
-    list-style: none;
-}
-
-nav ul li a {
-    display: block;
-    padding: 0.65rem 1.25rem;
-    margin: 0.25rem;
-    border-radius: var(--border-radius);
-    text-decoration: none;
-    text-align: center;
-    color: var(--color-text);
+.nav-logo,
+.footer-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex: 0 0 auto;
+    border-radius: 50%;
     background-color: var(--color-cream);
+    color: var(--color-dark);
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.nav-links a {
+    display: block;
+    padding: 0.55rem 1rem;
+    border-radius: 30px;
+    color: var(--color-cream);
     font-family: var(--font-nav);
-    font-weight: 500;
-    box-shadow: var(--shadow);
-    transition: background-color 0.2s ease,
-                color 0.2s ease;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-/* Hover and keyboard focus */
-
-nav ul li a:hover,
-nav ul li a:focus-visible {
-    background-color: var(--color-gray);
-    color: var(--color-cream);
-}
-
-/* Current page */
-
-nav ul li a.current {
-    background-color: var(--color-gray);
-    color: var(--color-cream);
-    min-width: 100px;
-}
-
-nav ul li a.current:hover {
-    background-color: var(--color-gray-dark);
+.nav-links a:hover,
+.nav-links a:focus-visible,
+.nav-links a.current {
+    background-color: var(--color-cream);
+    color: var(--color-dark);
 }
 
 /* Logo */

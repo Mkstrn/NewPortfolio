@@ -14,53 +14,85 @@
     <link href="./ss/style.css" rel="stylesheet">
 </head>
 
-<body>
+<body class="projects-page">
 
     <!-- Navigation -->
-    <nav>
-        <ul>
-            <li><a href="index.html" class="boxed-text">Home</a></li>
-            <li><a href="projects.html" class="current">My Work</a></li>
-            <li><a href="resume.html" class="boxed-text">Resume</a></li>
-            <li><a href="contact.html" class="boxed-text">Contact Me</a></li>
-            <li><a href="index.html" class="logo">Micayla Stern's Portfolio</a></li>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-logo" href="index.html">MS.</a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a class="current" href="projects.html">Projects</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
     </nav>
 
     <!-- Portfolio Page Heading -->
     <header id="projects-header">
-        <h1>My Work</h1>
-        <h2>Design, creativity, and accessibility.</h2>
+        <div class="projects-heading">
+            <p class="projects-eyebrow">EXPLORE</p>
+            <h1>My Work</h1>
+            <span class="heading-accent"></span>
+            <h2>Design, creativity, and accessibility.</h2>
+        </div>
     </header>
 
     <!-- Portfolio Categories -->
     <main id="projects">
 
         <section class="project-category">
-            <h2>UX Design</h2>
-            <p>
-                User-centered design focused on accessibility,
-                research, usability, and creating meaningful experiences.
-            </p>
-            <a href="ux-design.html">Explore UX Design</a>
+
+            <img src="photos/project1.jpg"
+                 alt="UX design project displayed on a laptop">
+
+            <div class="project-category-content">
+                <h2>UX Design</h2>
+
+                <p>
+                    User-centered design focused on accessibility,
+                    research, usability, and creating meaningful experiences.
+                </p>
+
+                <a href="ux-design.html">Explore UX Design <span>→</span></a>
+            </div>
+
         </section>
 
         <section class="project-category">
-            <h2>UI Design</h2>
-            <p>
-                Interface design, visual storytelling, layouts,
-                prototypes, and digital experiences.
-            </p>
-            <a href="ui-design.html">Explore UI Design</a>
+
+            <img src="photos/project2.jpg"
+                 alt="UI design wireframes and mobile interface">
+
+            <div class="project-category-content">
+                <h2>UI Design</h2>
+
+                <p>
+                    Interface design, visual storytelling, layouts,
+                    prototypes, and digital experiences.
+                </p>
+
+                <a href="ui-design.html">Explore UI Design <span>→</span></a>
+            </div>
+
         </section>
 
         <section class="project-category">
-            <h2>Personal Art Gallery</h2>
-            <p>
-                A collection of personal artwork, creative projects,
-                and artistic experiments.
-            </p>
-            <a href="/gallery/gallery.html">Explore My Art</a>
+
+            <img src="photos/art.jpg"
+                 alt="Personal artwork and creative experiments">
+
+            <div class="project-category-content">
+                <h2>Personal Art</h2>
+
+                <p>
+                    A collection of personal artwork, creative projects,
+                    and artistic experiments.
+                </p>
+
+                <a href="/gallery/gallery.html">Explore My Art <span>→</span></a>
+            </div>
+
         </section>
 
     </main>

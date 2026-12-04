@@ -1,183 +1,416 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <title>Micayla Stern's Portfolio</title>
-
-    <!-- Meta Tags -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Micayla Stern's design portfolio, showcasing accessible and inclusive design work.">
+    <title>Micayla Stern | Design Portfolio</title>
 
-    <!-- Stylesheet -->
-    <link href="./ss/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="./ss/style.css">
 </head>
 
-<body>
+<body id="top">
 
-    <!-- Navigation -->
-    <nav>
-        <ul>
-            <li><a href="index.html" class="current">Home</a></li>
-            <li><a href="projects.html" class="boxed-text">My Work</a></li>
-            <li><a href="resume.html" class="boxed-text">Resume</a></li>
-            <li><a href="contact.html" class="boxed-text">Contact Me</a></li>
-            <li><a href="index.html" class="logo">Micayla Stern's Portfolio</a></li>
+    <!-- NAVIGATION -->
+    <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-logo" href="index.html">MS.</a>
+
+        <ul class="nav-links">
+            <li><a class="current" href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="dp">
-        <h1>Accessible design is good design...</h1>
-        <h2>Let's make the world inclusive together!</h2>
-    </section>
+    <main class="page-shell">
 
-    <!-- About Me -->
-    <h2 class="heading">Hello! My name's Micayla!</h2>
-
-    <section id="sm-abt-me">
-
-        <img
-            src="photos/Photo1.JPG"
-            alt="Woman with short hair dyed bright pink and dark brown, sitting in a car and wearing a hoodie."
-        >
-
-        <div>
-            <p>
-                I spent four years working towards my bachelor's degree at
-                Michigan State University. With three years of design experience,
-                I strive to make the world a more inclusive space for all types
-                of people.
+        <!-- HERO -->
+        <header id="dp" class="hero">
+            <p class="eyebrow">EXPERIENCE ARCHITECTURE · UI/UX DESIGN</p>
+            <h1>Designing with people in mind.</h1>
+            <p class="hero-subtitle">
+                Accessible design is good design.
             </p>
+            <a class="text-link" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+        </header>
 
-            <p>
-                I believe that people deserve intentional design that works
-                with them, not against them. My design philosophy is simple:
-                "Accessible design is good design."
-            </p>
 
-            <p>
-                I've had the opportunity to work across a variety of design
-                environments, with some of my most notable experiences being
-                Constellation Cat Cafe and MSU Athletics. Through these
-                experiences, I collaborated with teams to improve the quality
-                of digital experiences and make navigating websites and online
-                systems more intuitive and accessible.
-            </p>
-        </div>
-
-    </section>
-
-    <!-- Portfolio Preview -->
-    <section id="sp">
-
-        <h2 class="heading">A Sneak Peek Into My Work</h2>
-
-        <div>
-            <p>1</p>
-            <p>2</p>
-            <p>3</p>
-        </div>
-
-    </section>
-
-    <!-- Primary Skills -->
-    <section id="ps">
-
-        <h2 class="heading">Primary Skills</h2>
-
-        <div>
-            <p>1</p>
-            <p>2</p>
-            <p>3</p>
-        </div>
-
-    </section>
-
-    <!-- Secondary Skills -->
-    <section id="ss">
-
-        <h2 class="heading">Secondary Skills</h2>
-
-        <div>
-            <p>1</p>
-            <p>2</p>
-            <p>3</p>
-        </div>
-
-    </section>
-
-    <!-- Beyond the Screen -->
-    <section id="beyond">
-
-        <h2 class="heading">Beyond the Screen</h2>
-
-        <div>
-            <img src="photos/bbkitty.jpg">
-            <img src="photos/concert Live.jpg">
-            <img src="photos/art.jpg">
-        </div>
-
-    </section>
-
-    <!-- Contact Form -->
-    <section class="mail">
-
-        <h2 class="heading">Let's Stay in Touch</h2>
-
-        <form id="mail">
-
-            <div class="form-group">
-                <label for="fname">First Name</label>
-                <input
-                    type="text"
-                    id="fname"
-                    name="fname"
-                    placeholder="Your name..."
-                    autocomplete="given-name"
-                    required
-                >
+        <!-- ABOUT ME -->
+        <section class="page-section about-section" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">A LITTLE ABOUT ME</p>
+                <h2>Getting to know me</h2>
             </div>
 
-            <div class="form-group">
-                <label for="lname">Last Name</label>
-                <input
-                    type="text"
-                    id="lname"
-                    name="lname"
-                    placeholder="Your last name..."
-                    autocomplete="family-name"
-                    required
-                >
+            <div class="about-layout">
+                <div class="about-image-wrap">
+                    <img src="photos/Photo1.JPG" alt="Portrait of Micayla">
+                </div>
+
+                <div class="about-copy">
+                    <p>
+                        I spent four years working towards my bachelor's degree at
+                        Michigan State University. With three years of design experience,
+                        I strive to make the world a more inclusive space for all types
+                        of people.
+                    </p>
+
+                    <p>
+                        I believe that people deserve intentional design that works with
+                        them, not against them. My design philosophy is simple:
+                        "Accessible design is good design."
+                    </p>
+
+                    <p>
+                        I've had the opportunity to work across a variety of design
+                        environments, with some of my most notable experiences being
+                        Constellation Cat Cafe and MSU Athletics. Through these
+                        experiences, I collaborated with teams to improve the quality
+                        of digital experiences and make navigating websites and online
+                        systems more intuitive and accessible.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SNEAK PEEK INTO MY WORK -->
+        <section class="page-section work-section" id="work">
+            <div class="section-heading">
+                <p class="eyebrow">SELECTED PROJECTS</p>
+                <h2>Sneak Peek Into My Work</h2>
+                <p class="section-intro">
+                    A few projects that highlight my approach to thoughtful,
+                    accessible, and user-centered design.
+                </p>
             </div>
 
-            <div class="form-group">
-                <label for="email">Email</label>
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Your email..."
-                    autocomplete="email"
-                    required
-                >
+            <div class="work-grid">
+
+                <article class="work-card">
+                    <a class="work-image-link" href="projects.html" aria-label="Explore the MSU Athletics project">
+                        <img src="photos/project1.jpg" alt="Preview of the MSU Athletics website audit project">
+                        <span class="image-arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <div class="work-info">
+                        <p class="project-type">01 / UX RESEARCH</p>
+                        <h3>MSU Athletics Website Audit</h3>
+                        <p>
+                            A complete content and structural audit of the MSU Athletics website.
+                            With the goal of improving site navigation and accessibility, a small
+                            team and I used web crawlers, user research, and heuristic analysis to
+                            restructure the user flow as well as reduce pain points found along
+                            the way under a tight schedule.
+                        </p>
+                        <a class="text-link" href="projects.html">View project <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="work-card">
+                    <a class="work-image-link" href="projects.html" aria-label="Explore the portfolio case study">
+                        <img src="photos/project2.jpg" alt="Preview of the portfolio design case study">
+                        <span class="image-arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <div class="work-info">
+                        <p class="project-type">02 / UI DESIGN</p>
+                        <h3>Building My Portfolio</h3>
+                        <p>
+                            An analysis of the UX and UI I used to create my portfolio from the
+                            ground up. Includes visual direction insights, low and high-fidelity
+                            wireframing, and a deep dive into the decisions made while coding.
+                        </p>
+                        <a class="text-link" href="projects.html">View project <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+                <article class="work-card">
+                    <a class="work-image-link" href="projects.html" aria-label="Explore the Louder Than Life app redesign">
+                        <img src="photos/project3.jpg" alt="Preview of the Louder Than Life festival app redesign">
+                        <span class="image-arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <div class="work-info">
+                        <p class="project-type">03 / APP DESIGN</p>
+                        <h3>Louder Than Life App</h3>
+                        <p>
+                            A redesign of the Louder than Life music festival app. Includes
+                            features such as an interactive map, an online ordering platform,
+                            band information and more.
+                        </p>
+                        <a class="text-link" href="projects.html">View project <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- PRIMARY SKILLS -->
+        <section class="page-section skills-section" id="primary-skills">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I BRING TO THE TABLE</p>
+                <h2>Primary Skills</h2>
+                <p class="section-intro">
+                    Click a skill to learn a little more about how I use it.
+                </p>
             </div>
 
-            <div class="form-group">
-                <label for="subject">Start Writing</label>
-                <textarea
-                    id="subject"
-                    name="subject"
-                    placeholder="I am contacting you for..."
-                    required
-                ></textarea>
+            <div class="skills-grid">
+
+                <details class="skill-item">
+                    <summary>
+                        <span class="skill-number">01</span>
+                        <span class="skill-name">User Research</span>
+                        <span class="skill-plus" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="skill-description">
+                        <p>
+                            Understanding user needs through research and analysis
+                            to identify opportunities for more intuitive experiences.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="skill-item">
+                    <summary>
+                        <span class="skill-number">02</span>
+                        <span class="skill-name">Wireframing</span>
+                        <span class="skill-plus" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="skill-description">
+                        <p>
+                            Translating ideas into low- and high-fidelity layouts
+                            that help shape structure, hierarchy, and user flow.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="skill-item">
+                    <summary>
+                        <span class="skill-number">03</span>
+                        <span class="skill-name">Information Architecture</span>
+                        <span class="skill-plus" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="skill-description">
+                        <p>
+                            Organizing content and navigation so people can find
+                            what they need and move through a digital experience
+                            with confidence.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="skill-item">
+                    <summary>
+                        <span class="skill-number">04</span>
+                        <span class="skill-name">Accessibility</span>
+                        <span class="skill-plus" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="skill-description">
+                        <p>
+                            Considering inclusive design principles and usability
+                            to create experiences that work for a wider range of people.
+                        </p>
+                    </div>
+                </details>
+
+            </div>
+        </section>
+
+
+        <!-- SECONDARY SKILLS -->
+        <section class="page-section secondary-section" id="secondary-skills">
+            <div class="section-heading">
+                <p class="eyebrow">TOOLS & TECHNIQUES</p>
+                <h2>Secondary Skills</h2>
+                <p class="section-intro">
+                    The tools and additional skills that support my design process.
+                </p>
             </div>
 
-            <input type="submit" value="Send">
+            <div class="skills-grid secondary-grid">
 
-        </form>
+                <details class="skill-item">
+                    <summary>
+                        <span class="skill-number">01</span>
+                        <span class="skill-name">Figma</span>
+                        <span class="skill-plus" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="skill-description">
+                        <p>
+                            Used for interface design, wireframing, prototyping,
+                            and developing visual design systems.
+                        </p>
+                    </div>
+                </details>
 
-    </section>
+                <details class="skill-item">
+                    <summary>
+                        <span class="skill-number">02</span>
+                        <span class="skill-name">Miro</span>
+                        <span class="skill-plus" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="skill-description">
+                        <p>
+                            A collaborative space for brainstorming, organizing
+                            ideas, and mapping out design processes.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="skill-item">
+                    <summary>
+                        <span class="skill-number">03</span>
+                        <span class="skill-name">HTML & CSS</span>
+                        <span class="skill-plus" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="skill-description">
+                        <p>
+                            Building and styling web pages while considering
+                            structure, responsiveness, and accessibility.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="skill-item">
+                    <summary>
+                        <span class="skill-number">04</span>
+                        <span class="skill-name">Adobe Creative Cloud</span>
+                        <span class="skill-plus" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="skill-description">
+                        <p>
+                            Supporting visual communication and creative work
+                            through Adobe design tools.
+                        </p>
+                    </div>
+                </details>
+
+            </div>
+        </section>
+
+
+        <!-- BEYOND THE SCREEN -->
+        <section class="page-section beyond-section" id="beyond">
+            <div class="section-heading">
+                <p class="eyebrow">LIFE OUTSIDE OF DESIGN</p>
+                <h2>Beyond the Screen</h2>
+                <p class="section-intro">
+                    A few things that inspire me when I'm away from my computer.
+                </p>
+            </div>
+
+            <div class="gallery-grid">
+
+                <details class="gallery-item gallery-tall">
+                    <summary>
+                        <img src="photos/bbkitty.jpg" alt="A personal photo of a cat">
+                        <span class="gallery-overlay">
+                            <span>Little moments</span>
+                            <span class="gallery-plus" aria-hidden="true">+</span>
+                        </span>
+                    </summary>
+                    <div class="gallery-caption">
+                        <h3>Little moments</h3>
+                        <p>A little glimpse into the things that make me smile.</p>
+                    </div>
+                </details>
+
+                <details class="gallery-item gallery-wide">
+                    <summary>
+                        <img src="photos/concert Live.jpg" alt="A live concert">
+                        <span class="gallery-overlay">
+                            <span>Live music</span>
+                            <span class="gallery-plus" aria-hidden="true">+</span>
+                        </span>
+                    </summary>
+                    <div class="gallery-caption">
+                        <h3>Live music</h3>
+                        <p>Finding inspiration in music, energy, and live experiences.</p>
+                    </div>
+                </details>
+
+                <details class="gallery-item gallery-art">
+                    <summary>
+                        <img src="photos/art.jpg" alt="Personal artwork">
+                        <span class="gallery-overlay">
+                            <span>Personal art</span>
+                            <span class="gallery-plus" aria-hidden="true">+</span>
+                        </span>
+                    </summary>
+                    <div class="gallery-caption">
+                        <h3>Personal art</h3>
+                        <p>Making things just for the joy of creating.</p>
+                    </div>
+                </details>
+
+            </div>
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="page-section contact-section" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Have something in mind?</h2>
+                <p class="section-intro">
+                    I'd love to hear from you. Let's start a conversation.
+                </p>
+            </div>
+
+            <div class="contact-layout">
+                <div class="contact-image">
+                    <img src="photos/contact.jpg" alt="A creative workspace">
+                    <div class="contact-image-caption">
+                        <p>Good things start with a conversation.</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrap">
+                    <!-- Add a form service or backend before using this form to receive messages. -->
+                    <form id="mail" action="#" method="post">
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fname">First Name</label>
+                                <input type="text" id="fname" name="fname"
+                                    autocomplete="given-name" placeholder="Your name...">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="lname">Last Name</label>
+                                <input type="text" id="lname" name="lname"
+                                    autocomplete="family-name" placeholder="Your last name...">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email"
+                                autocomplete="email" placeholder="Your email...">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Start Writing</label>
+                            <textarea id="subject" name="subject"
+                                placeholder="I am contacting you for..."></textarea>
+                        </div>
+
+                        <input type="submit" value="Send">
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <a href="#top" class="footer-logo">MS.</a>
+        <p>Designed with intention by Micayla Stern.</p>
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+    </footer>
 
 </body>
 </html>

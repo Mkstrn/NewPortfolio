@@ -12,13 +12,14 @@
     </head>
 
     <body>
-        <nav>
-        <ul>
-            <li><a href="index.html" class="boxed-text">Home</a></li>
-            <li><a href="projects.html" class="boxed-text">My Work</a></li>
-            <li><a href="resume.html" class="boxed-text">Resume</a></li>
-            <li><a href="contact.html" class="current">Contact Me</a></li>
-            <li><a href="#" class="logo">Micayla Stern's Portfolio</a></li>
+        <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-logo" href="index.html">MS.</a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a class="current" href="contact.html">Contact</a></li>
         </ul>
     </nav>
 
@@ -26,9 +27,10 @@
     
     <div class="mail">
         
-        <form id="mail">
-            <h1>Lets Connect!</h1>
-            <section id="linkedin">
+        <section class="page-section contact-section" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <section id="linkedin">
                 <a href="https://www.linkedin.com/in/micayla-stern/" 
                 target="_blank" 
                 rel="noopener noreferrer" 
@@ -39,30 +41,56 @@
                     </svg>
                 </a>
             </section>
-             <div class="form-group">
-                <label for="fname">First Name</label>
-                <input type="text" id="fname" placeholder="Your name..">
+                <h2>Have something in mind?</h2>
+                
+                <p class="section-intro">
+                    I'd love to hear from you. Let's start a conversation.
+                </p>
             </div>
 
-            <div class="form-group">
-                <label for="lname">Last Name</label>
-                <input type="text" id="lname" placeholder="Your last name..">
-            </div>
+            <div class="contact-layout">
+                <div class="contact-image">
+                    <img src="photos/contact.jpg" alt="A creative workspace">
+                    <div class="contact-image-caption">
+                        <p>Good things start with a conversation.</p>
+                    </div>
+                </div>
 
-            <div class="form-group">
-                <label for="email">Email</label>
-                <input type="text" id="email" placeholder="Your email..">
-            </div>
+                <div class="contact-form-wrap">
+                    <!-- Add a form service or backend before using this form to receive messages. -->
+                    <form id="mail" action="#" method="post">
 
-            <div class="form-group">
-                <label for="subject">Start Writing</label>
-                <textarea id="subject" placeholder="I am contacting you for.."></textarea>
-            </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fname">First Name</label>
+                                <input type="text" id="fname" name="fname"
+                                    autocomplete="given-name" placeholder="Your name...">
+                            </div>
 
-            <input type="submit" value="Send">
-        
-        </form>
-        </div>
+                            <div class="form-group">
+                                <label for="lname">Last Name</label>
+                                <input type="text" id="lname" name="lname"
+                                    autocomplete="family-name" placeholder="Your last name...">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email"
+                                autocomplete="email" placeholder="Your email...">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Start Writing</label>
+                            <textarea id="subject" name="subject"
+                                placeholder="I am contacting you for..."></textarea>
+                        </div>
+
+                        <input type="submit" value="Send">
+                    </form>
+                </div>
+            </div>
+        </section>
         
     </body>
 </HTML>
