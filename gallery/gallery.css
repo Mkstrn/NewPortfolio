@@ -1,173 +1,393 @@
-/* GENERAL PAGE STYLING */
-       
+
+/* ========================================
+   PERSONAL ART GALLERY
+   Option 1 Heading + Option 3 Artwork Cards
+======================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Epunda+Slab:wght@300..900&family=Gabriela&family=Inter:wght@400;500;600;700&display=swap');
 
 
+/* ----------------------------------------
+   1. PAGE BASE
+---------------------------------------- */
 
-body {
-    background-color: #6B7C98;
+.art-gallery-body {
+    margin: 0;
+    background-color: #F7F5F2;
+    color: #353535;
+    font-family: 'Inter', sans-serif;
 }
+
 .art-gallery-page {
-            background-color: #6B7C98;
-            color: #353535;
-            min-height: 100vh;
-            padding: 40px 7%;
-        }
-
-        /* HEADER */
-        .gallery-header {
-            text-align: center;
-            margin: 30px auto 55px;
-        }
-
-        .gallery-header h1 {
-            font-family: 'Gabriela', serif;
-            color: #E9E6E7;
-            font-size: 2.8rem;
-            margin-bottom: 12px;
-        }
-
-        .gallery-header p {
-            font-family: 'Inter', sans-serif;
-            color: #E9E6E7;
-            font-size: 1rem;
-            line-height: 1.7;
-        }
-
-        /* BACK BUTTON */
-        .gallery-back {
-            display: inline-block;
-            text-decoration: none;
-            background-color: #5E5653;
-            color: #E9E6E7;
-            padding: 12px 22px;
-            border-radius: 20px;
-            border: 2px solid #AB978C;
-            font-family: 'Epunda Slab', serif;
-            transition: 0.3s ease;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.12);
-        }
-
-        .gallery-back:hover {
-            background-color: #AB978C;
-            color: #353535;
-            transform: translateY(-3px);
-        }
-
-        /* PINTEREST-STYLE GALLERY */
-        .art-gallery {
-            columns: 3;
-            column-gap: 25px;
-            max-width: 1150px;
-            margin: 0 auto;
-        }
-
-        
-/* PINTEREST-STYLE GALLERY */
-.art-gallery {
-    columns: 3;
-    column-gap: 25px;
-    max-width: 1150px;
-    margin: 0 auto;
+    width: 100%;
+    min-height: 100vh;
+    padding-bottom: 0;
 }
 
-/* INDIVIDUAL ARTWORK CARDS */
-.art-card {
-    display: inline-block;
-    width: 100%;
-    margin-bottom: 25px;
-    break-inside: avoid;
-    background-color: #E9E6E7;
-    border: 5px solid #AB978C;
+
+/* ----------------------------------------
+   2. BACK TO PORTFOLIO
+---------------------------------------- */
+
+.gallery-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    margin: 2.5rem 5% 0;
+    padding-bottom: 5px;
+
+    color: #5E5653;
+    border-bottom: 1px solid #AB978C;
+
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition: color 0.25s ease, gap 0.25s ease;
+}
+
+.gallery-back:hover {
+    color: #6B7C98;
+    gap: 13px;
+}
+
+
+/* ----------------------------------------
+   3. GALLERY HEADER
+   Subtle & Editorial
+---------------------------------------- */
+
+.gallery-header {
+    position: relative;
+
+    width: 90%;
+    max-width: 1450px;
+    margin: 55px auto 45px;
+
+    text-align: left;
+}
+
+.gallery-eyebrow {
+    margin: 0 0 12px;
+
+    color: #6B7C98;
+
+    font-family: 'Gabriela', serif;
+    font-size: 0.95rem;
+    font-weight: normal;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.gallery-header h1 {
+    margin: 0;
+
+    color: #5E5653;
+
+    font-family: 'Gabriela', serif;
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    font-weight: normal;
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+}
+
+.gallery-accent {
+    display: block;
+
+    width: 85px;
+    height: 7px;
+    margin: 20px 0;
+
+    background-color: #6B7C98;
     border-radius: 20px;
+}
+
+.gallery-intro {
+    max-width: 560px;
+    margin: 0;
+
+    color: #66666A;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 0.98rem;
+    line-height: 1.8;
+}
+
+
+/* ----------------------------------------
+   4. ARTWORK GALLERY
+   Pinterest-Inspired Cards
+---------------------------------------- */
+
+.art-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 24px;
+
+    width: 86%;
+    max-width: 1350px;
+    margin: 0 auto 65px;
+}
+
+
+/* ----------------------------------------
+   5. ARTWORK CARDS
+---------------------------------------- */
+
+.art-card {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+
     overflow: hidden;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-    transition: transform 0.3s ease;
+
+    background-color: #F7F5F2;
+    border: 1px solid rgba(94, 86, 83, 0.14);
+    border-radius: 9px;
+
+    box-shadow: 0 5px 18px rgba(53, 53, 53, 0.07);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
 }
 
 .art-card:hover {
-    transform: translateY(-6px);
+    transform: translateY(-4px);
+
+    border-color: rgba(107, 124, 152, 0.55);
+
+    box-shadow: 0 10px 25px rgba(53, 53, 53, 0.12);
 }
 
-/* IMAGE SIZES */
-.artwork-one {
-    aspect-ratio: 4 / 5;
+
+/* ----------------------------------------
+   6. ARTWORK IMAGES
+---------------------------------------- */
+
+.art-image {
+    width: 100%;
+    overflow: hidden;
+
+    background-color: #E9E6E7;
 }
 
-.artwork-two {
-    aspect-ratio: 1 / 1;
+.art-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    transition: transform 0.45s ease;
 }
 
-.artwork-three {
-    aspect-ratio: 3 / 4;
+.art-card:hover .art-image img {
+    transform: scale(1.035);
 }
 
-/* RESPONSIVE DESIGN */
-@media (max-width: 850px) {
+
+/* ----------------------------------------
+   7. ARTWORK CAPTIONS
+---------------------------------------- */
+
+.art-caption {
+    padding: 15px 16px 17px;
+
+    background-color: #F7F5F2;
+}
+
+/* Subtle variation between cards */
+.art-card:nth-child(3n + 2) .art-caption {
+    background-color: #EEF0F2;
+}
+
+.art-card:nth-child(3n) .art-caption {
+    background-color: #E9E6E7;
+}
+
+.art-caption h2 {
+    margin: 0 0 5px;
+
+    color: #5E5653;
+
+    font-family: 'Gabriela', serif;
+    font-size: 1.12rem;
+    font-weight: normal;
+    line-height: 1.3;
+}
+
+.art-caption p {
+    margin: 0;
+
+    color: #66666A;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 0.78rem;
+    line-height: 1.55;
+}
+
+/* Optional small blue detail on hover */
+.art-card:hover .art-caption h2 {
+    color: #6B7C98;
+}
+
+
+/* ----------------------------------------
+   8. FOOTER
+---------------------------------------- */
+
+.gallery-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+
+    padding: 25px 5%;
+
+    background-color: #5E5653;
+    color: #F7F5F2;
+}
+
+.gallery-footer p {
+    margin: 0;
+
+    color: #E9E6E7;
+    font-size: 0.78rem;
+}
+
+.gallery-footer a {
+    color: #E9E6E7;
+    font-size: 0.78rem;
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.gallery-footer a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+
+/* ----------------------------------------
+   9. TABLET
+---------------------------------------- */
+
+@media (max-width: 900px) {
+
+    .gallery-header {
+        margin-top: 45px;
+        margin-bottom: 35px;
+    }
+
     .art-gallery {
-        columns: 2;
+        width: 90%;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .art-card {
+        margin-bottom: 20px;
+    }
+
+    .art-caption {
+        padding: 12px;
+    }
+
+    .art-caption h2 {
+        font-size: 1rem;
     }
 }
 
-@media (max-width: 550px) {
+
+/* ----------------------------------------
+   10. MOBILE
+   Retains three columns
+---------------------------------------- */
+
+@media (max-width: 600px) {
+
+    .gallery-back {
+        margin-top: 1.5rem;
+    }
+
+    .gallery-header {
+        margin-top: 40px;
+        margin-bottom: 30px;
+    }
+
+    .gallery-header h1 {
+        font-size: clamp(2.5rem, 10vw, 3.5rem);
+    }
+
+    .gallery-eyebrow {
+        font-size: 0.8rem;
+    }
+
+    .gallery-intro {
+        font-size: 0.85rem;
+    }
+
     .art-gallery {
-        columns: 1;
+        width: 92%;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .art-card {
+        margin-bottom: 13px;
+        border-radius: 6px;
+    }
+
+    .art-caption {
+        padding: 8px 7px 10px;
+    }
+
+    .art-caption h2 {
+        font-size: 0.78rem;
+    }
+
+    .art-caption p {
+        font-size: 0.65rem;
+        line-height: 1.4;
+    }
+
+    .gallery-footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 22px 5%;
     }
 }
 
-        /* IMAGE CAPTIONS */
-        .art-caption {
-            padding: 16px 18px;
-            font-family: 'Inter', sans-serif;
-            color: #353535;
-        }
 
-        .art-caption h2 {
-            font-family: 'Gabriela', serif;
-            font-size: 1.1rem;
-            margin: 0 0 6px;
-            color: #5E5653;
-        }
+/* ----------------------------------------
+   11. ACCESSIBILITY
+---------------------------------------- */
 
-        .art-caption p {
-            font-size: 0.85rem;
-            margin: 0;
-            line-height: 1.5;
-        }
+.gallery-back:focus-visible,
+.gallery-footer a:focus-visible {
+    outline: 3px solid #6B7C98;
+    outline-offset: 4px;
+}
 
-        .art-placeholder {
-            object-fit: cover;
-            padding: 0;
-        }
+@media (prefers-reduced-motion: reduce) {
 
-        /* FOOTER */
-        .gallery-footer {
-            text-align: center;
-            margin-top: 65px;
-            padding: 25px 0;
-            color: #E9E6E7;
-            font-family: 'Inter', sans-serif;
-            font-size: 0.85rem;
-        }
+    .gallery-back,
+    .art-card,
+    .art-image img,
+    .gallery-footer a {
+        transition: none;
+    }
 
-        /* RESPONSIVE DESIGN */
-        @media (max-width: 850px) {
-            .art-gallery {
-                columns: 2;
-            }
-        }
+    .art-card:hover {
+        transform: none;
+    }
 
-        @media (max-width: 550px) {
-            .art-gallery {
-                columns: 1;
-            }
-
-            .gallery-header h1 {
-                font-size: 2rem;
-            }
-
-            .art-gallery-page {
-                padding: 25px 5%;
-            }
-        }
+    .art-card:hover .art-image img {
+        transform: none;
+    }
+}
