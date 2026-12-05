@@ -491,8 +491,8 @@ textarea {
 
 .gallery-grid {
     display: grid;
-    grid-template-columns: 1fr 1.2fr 0.9fr;
-    grid-template-rows: 230px 190px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: 280px;
     gap: 1rem;
     align-items: stretch;
 }
@@ -500,17 +500,20 @@ textarea {
 .gallery-item {
     position: relative;
     min-width: 0;
+    height: 330px;
     overflow: hidden;
-    background-color: var(--color-cream);
     border-radius: 4px;
+    background-color: var(--color-cream);
 }
+
+/* IMAGE */
 
 .gallery-item summary {
     position: relative;
     display: block;
     width: 100%;
     height: 100%;
-    min-height: 180px;
+    min-height: 190px;
     overflow: hidden;
     cursor: pointer;
     list-style: none;
@@ -525,88 +528,203 @@ textarea {
 }
 
 .gallery-item summary img {
+    display: block;
     width: 100%;
     height: 100%;
-    min-height: 180px;
+    min-height: 190px;
     object-fit: cover;
-    transition: transform 0.35s ease;
+    transition: filter 0.4s ease, transform 0.4s ease;
 }
 
-.gallery-item summary:hover img,
-.gallery-item[open] summary img {
+/* IMAGE HOVER */
+
+.gallery-item summary:hover img {
     transform: scale(1.04);
 }
 
-.gallery-tall {
-    grid-row: span 2;
-}
-
-.gallery-wide {
-    grid-column: 2;
-    grid-row: span 2;
-}
-
-.gallery-art {
-    grid-column: 3;
-}
+/* IMAGE OVERLAY */
 
 .gallery-overlay {
     position: absolute;
     inset: auto 0 0;
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    gap: 1rem;
-    padding: 1.1rem;
-    background: linear-gradient(transparent, rgba(30, 30, 30, 0.72));
+    align-items: center;
+    padding: 1rem;
     color: white;
-    font-family: var(--font-heading);
-    font-size: 1rem;
+    background: linear-gradient(transparent, rgba(20, 30, 40, 0.65));
+    transition: opacity 0.3s ease;
 }
 
-.gallery-plus {
-    display: grid;
-    width: 30px;
-    height: 30px;
-    flex: 0 0 auto;
-    place-items: center;
-    border: 1px solid rgba(255, 255, 255, 0.8);
-    border-radius: 50%;
-    font-family: var(--font-body);
+.gallery-overlay span:first-child {
+    font-family: var(--font-heading);
     font-size: 1.1rem;
 }
 
+.gallery-plus {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border: 1px solid rgba(255,255,255,0.8);
+    border-radius: 50%;
+    font-size: 1.2rem;
+}
+
+/* CLICKED IMAGE */
+
+.gallery-item[open] {
+    z-index: 2;
+}
+
+.gallery-item[open] summary img {
+    filter: blur(5px) brightness(0.4);
+    transform: scale(1.06);
+}
+
+.gallery-item[open] .gallery-overlay {
+    opacity: 0;
+}
+
+/* TEXT OVER IMAGE */
+
 .gallery-caption {
-    padding: 1rem 1.1rem 1.1rem;
-    background-color: var(--color-paper);
-    animation: reveal 0.2s ease;
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    padding: 1rem;
+    color: white;
+    background: rgba(28, 43, 55, 0.18);
+
+    animation: reveal 0.35s ease;
+    overflow: hidden;
+    pointer-events: auto;
 }
 
 .gallery-caption h3 {
-    margin-bottom: 0.4rem;
-    font-size: 1.05rem;
+    flex-shrink: 0;
+    margin: 0 0 0.6rem;
+    color: white;
+    font-family: var(--font-heading);
+    font-size: clamp(1rem, 1.5vw, 1.4rem);
 }
 
 .gallery-caption p {
-    margin-bottom: 0;
-    color: var(--color-muted);
-    font-size: 0.85rem;
-    line-height: 1.6;
+    margin: 0;
+    color: white;
+    font-size: 0.82rem;
+    line-height: 1.5;
+
+    overflow-y: auto;
+    min-height: 0;
+    flex: 1;
+
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255,255,255,0.6) transparent;
 }
 
+.gallery-caption p::-webkit-scrollbar {
+    width: 4px;
+}
 
-/* ========================================
-   12. CONTACT
-======================================== */
+.gallery-caption p::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.6);
+    border-radius: 10px;
+}
 
+/* GRID PLACEMENT */
+
+.gallery-tall {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.gallery-wide {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.gallery-art {
+    grid-column: 3;
+    grid-row: 1;
+}
+
+/* Left image */
+.gallery-tall summary img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 15%;
+    transform-origin: center center;
+}
+
+/* Right image */
+.gallery-art summary img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    transform-origin: center center;
+}
+
+/* MINUS BUTTON */
+
+.gallery-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 30px;
+    height: 30px;
+
+    border: 1px solid rgba(255,255,255,0.8);
+    border-radius: 50%;
+
+    background: rgba(255,255,255,0.12);
+    color: white;
+
+    font-size: 1.4rem;
+    line-height: 1;
+    cursor: pointer;
+
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.gallery-close:hover {
+    background: rgba(255,255,255,0.3);
+    transform: scale(1.08);
+}
+
+/* ========================
+    Contact image 
+    ========================*/
 .contact-layout {
     display: grid;
     grid-template-columns: minmax(250px, 0.85fr) minmax(0, 1.15fr);
     gap: clamp(2rem, 5vw, 4.5rem);
     align-items: stretch;
+    width: 100%;
 }
 
-/* Contact image */
+.contact-image {
+    min-width: 0;
+}
+
+.contact-form-wrap {
+    min-width: 0;
+}
 .contact-image {
     position: relative;
     min-height: 420px;
@@ -1044,6 +1162,49 @@ body.projects-page {
 /* ========================================
    17. RESPONSIVE DESIGN
 ======================================== */
+
+@media (max-width: 650px) {
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 330px 190px;
+        gap: 0.65rem;
+    }
+
+    .gallery-tall {
+        grid-column: 1;
+        grid-row: span 2;
+    }
+
+    .gallery-tall summary img {
+        object-fit: cover;
+        object-position: 100%;
+    }
+
+    .gallery-wide {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .gallery-art {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    .gallery-caption {
+        padding: 0.8rem;
+    }
+
+    .gallery-caption h3 {
+        font-size: 1rem;
+        margin-bottom: 0.4rem;
+    }
+
+    .gallery-caption p {
+        font-size: 0.7rem;
+        line-height: 1.45;
+    }
+}
 
 @media screen and (max-width: 900px) {
     .about-layout {
