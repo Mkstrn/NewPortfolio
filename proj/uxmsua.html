@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -57,9 +56,9 @@
                 <h1>MSU Athletics Content and Structural Audit</h1>
 
                 <p class="case-hero-description">
-                     <!-- A short introduction to your project. Explain what
-                    you created, who it was designed for, and what
-                    problem you were hoping to solve. -->
+                    An exploration of information architecture, website navigation,
+                    and accessibility through an independent evaluation and redesign
+                    of the Michigan State University Athletics website.
                 </p>
 
                 <div class="case-tags">
@@ -72,7 +71,7 @@
 
             <div class="case-hero-image">
                 <!-- Replace with your project hero image -->
-                <img src="photos/hero.jpg"
+                <img src="../photos/msuaherositemap.png"
                      alt="Preview of the completed project">
             </div>
 
@@ -80,8 +79,8 @@
 
 
         <!-- ========================================
-             2. PROJECT OVERVIEW
-        ======================================== -->
+     2. PROJECT OVERVIEW
+======================================== -->
 
         <section class="case-section overview-section">
 
@@ -96,15 +95,24 @@
                     <h3>Getting to Know the Project</h3>
 
                     <p>
-                        <!--Introduce the project in more detail. Discuss
-                        the purpose behind it, the initial idea, and
-                        the circumstances that led to its creation. -->
+                        The Michigan State University (MSU) Athletics website serves as a central
+                        resource for information surrounding the university's athletic programs,
+                        events, and department. With navigation categories ranging from sports and
+                        schedules to tickets, gameday information, and department resources, the
+                        site offers a wide variety of content to its visitors. However, my partner
+                        and I saw an opportunity to challenge the existing navigation structure
+                        and explore how improvements to its organization could create a more
+                        cohesive, intuitive, and accessible experience.
                     </p>
 
                     <p>
-                        <!--This is a good place to explain why the
-                        project matters and what you hoped to
-                        accomplish through your work.-->
+                        Our decision to focus on the site's navigation was driven by the diverse
+                        audience it serves and the volume of information users must navigate to
+                        find what they need. Students, faculty, alumni, and fans all rely on the
+                        website for different purposes, making clear and efficient information
+                        discovery essential. We wanted to explore how a more intentional
+                        navigation structure could better support these users and make finding
+                        relevant information a more seamless experience.
                     </p>
                 </div>
 
@@ -116,30 +124,39 @@
                     </div>
 
                     <div class="detail-item">
-                        <h4>Timeline</h4>
-                        <p>Insert Project Timeline</p>
+                        <h4>Collaboration</h4>
+                        <p>Partner Project</p>
                     </div>
 
                     <div class="detail-item">
                         <h4>Tools</h4>
-                        <p><!--Figma, HTML, CSS, etc.--></p>
+                        <p>Screaming Frog, Google Sheets</p>
                     </div>
 
                     <div class="detail-item">
                         <h4>Project Type</h4>
-                        <p><!--Academic / Personal / Professional--></p>
+                        <p>Academic</p>
                     </div>
 
                 </div>
 
             </div>
 
+            <div class="full-image">
+                <!-- Replace with a screenshot of the original MSU Athletics homepage -->
+                <img src="photos/msu-overview.jpg"
+                     alt="Original MSU Athletics website homepage">
+                <p class="image-caption">
+                    The original Michigan State University Athletics website.
+                </p>
+            </div>
+
         </section>
 
 
         <!-- ========================================
-             3. THE PROBLEM
-        ======================================== -->
+     3. THE PROBLEM
+======================================== -->
 
         <section class="case-section problem-section">
 
@@ -148,35 +165,110 @@
                 <h2>Understanding the Problem</h2>
             </div>
 
-            <div class="text-image-layout">
+            <div class="section-intro">
+                <h3>What Needs to Be Solved?</h3>
 
-                <div class="section-copy">
-                    <h3>What Needed to Be Solved?</h3>
+                <p>
+                    My initial evaluation of the MSU Athletics website revealed several
+                    opportunities for improvement, with the most prominent being the complexity
+                    and organization of its navigation. The website featured eight dropdown
+                    menus, creating an opportunity to simplify how users access information
+                    and navigate between sections.
+                </p>
+            </div>
 
+            <div class="research-grid">
+
+                <article class="research-card">
+                    <span class="card-number">01</span>
+                    <h3>Navigation Redundancy</h3>
                     <p>
-                        <!--Describe the problem your project was
-                        designed to address. What wasn't working?
-                        What was missing? What opportunities did
-                        you identify?-->
+                        One particularly noticeable issue was the overlap between the Sports
+                        and Schedules navigation categories. Despite having separate labels,
+                        both directed users toward the same content, creating unnecessary
+                        repetition within the navigation structure.
                     </p>
+                </article>
 
+                <article class="research-card">
+                    <span class="card-number">02</span>
+                    <h3>Inconsistent Organization</h3>
                     <p>
-                        <!-- Explain the reasoning behind the project
-                        and the challenges you wanted to overcome. -->
+                        We identified inconsistencies throughout the website's subheaders
+                        across the different athletic programs. These differences made the
+                        overall experience feel less cohesive and presented an opportunity
+                        to establish a more standardized structure.
                     </p>
+                </article>
 
-                    <h3>Project Goals</h3>
+                <article class="research-card">
+                    <span class="card-number">03</span>
+                    <h3>Inconsistent Interactions</h3>
+                    <p>
+                        The website lacked consistency in its interactive elements. Hover
+                        states were not consistently applied across links, making it difficult
+                        to establish a predictable interaction experience.
+                    </p>
+                </article>
 
-                    <ul class="case-list">
-                        <!--<li>First project goal goes here.</li>
-                        <li>Second project goal goes here.</li>
-                        <li>Third project goal goes here.</li>-->
-                    </ul>
+                <article class="research-card">
+                    <span class="card-number">04</span>
+                    <h3>Unclear Visual Feedback</h3>
+                    <p>
+                        The color difference between default and hover states was subtle,
+                        making interactive feedback less distinguishable. This presented
+                        an opportunity to improve the visibility of interactive elements.
+                    </p>
+                </article>
+
+            </div>
+
+            <div class="full-image">
+                <!-- Replace with an annotated screenshot of the original navigation -->
+                <img src="photos/original-navigation.jpg"
+                     alt="Original MSU Athletics navigation and identified pain points">
+                <p class="image-caption">
+                    An examination of the original navigation structure and its inconsistencies.
+                </p>
+            </div>
+
+            <div class="goals-section">
+
+                <div class="section-heading">
+                    <p class="eyebrow">OUR DIRECTION</p>
+                    <h2>Project Goals</h2>
                 </div>
 
-                <div class="case-image">
-                    <img src="photos/research.jpg"
-                         alt="Research or project inspiration">
+                <div class="research-grid">
+
+                    <article class="research-card goal-card">
+                        <span class="card-number">01</span>
+                        <h3>Eliminate Redundancy</h3>
+                        <p>
+                            Consolidate overlapping navigation categories and remove
+                            unnecessary repetition to create a more streamlined browsing
+                            experience.
+                        </p>
+                    </article>
+
+                    <article class="research-card goal-card">
+                        <span class="card-number">02</span>
+                        <h3>Improve Navigation Clarity</h3>
+                        <p>
+                            Establish clear, intuitive labels and organization that help
+                            users understand where to find the information they need.
+                        </p>
+                    </article>
+
+                    <article class="research-card goal-card">
+                        <span class="card-number">03</span>
+                        <h3>Establish Consistency</h3>
+                        <p>
+                            Standardize subheaders, links, buttons, and interactive states
+                            across the website to create a cohesive user experience.
+                        </p>
+                    </article>
+
                 </div>
 
             </div>
@@ -185,22 +277,28 @@
 
 
         <!-- ========================================
-             4. RESEARCH & DISCOVERY
-        ======================================== -->
+     4. RESEARCH & DISCOVERY
+======================================== -->
 
         <section class="case-section research-section">
 
             <div class="section-heading">
                 <p class="eyebrow">03 / RESEARCH & DISCOVERY</p>
-                <h2>Research and Discovery</h2>
+                <h2>Our Approach</h2>
             </div>
 
             <div class="section-intro">
                 <p>
-                    <!--Explain how you approached the research phase.
-                    Discuss the methods you used, the information
-                    you gathered, and how your findings influenced
-                    the direction of the project.-->
+                    Before beginning the redesign, my partner and I independently evaluated
+                    the existing MSU Athletics website. We examined its navigation structure,
+                    content organization, and interactive elements to identify inconsistencies
+                    and opportunities for improvement.
+                </p>
+
+                <p>
+                    Our approach combined website auditing, structural analysis, and research
+                    into established UX navigation principles to better understand the existing
+                    experience and establish a foundation for our redesign.
                 </p>
             </div>
 
@@ -208,39 +306,110 @@
 
                 <article class="research-card">
                     <span class="card-number">01</span>
-                    <h3>Research Method</h3>
+                    <h3>Website Audit</h3>
                     <p>
-                        <!--Describe your research methods, interviews,
-                        surveys, observations, or other discovery
-                        techniques.-->
+                        We began by using Screaming Frog to crawl the website, identify broken
+                        links, and gain a better understanding of its overall structure.
                     </p>
                 </article>
 
                 <article class="research-card">
                     <span class="card-number">02</span>
-                    <h3>Key Findings</h3>
+                    <h3>Navigation Hierarchy</h3>
                     <p>
-                        <!--Highlight the most important findings and
-                        discoveries from your research.-->
+                        We created a comprehensive spreadsheet in Google Sheets documenting
+                        the first, second, third, and fourth levels of navigation throughout
+                        the site. This allowed us to examine how information was organized
+                        and identify areas of redundancy and inconsistency.
                     </p>
                 </article>
 
                 <article class="research-card">
                     <span class="card-number">03</span>
-                    <h3>User Needs</h3>
+                    <h3>UX Research</h3>
                     <p>
-                        <!--Explain what your audience needed and how
-                        those needs shaped your design decisions.-->
+                        We conducted research into established website navigation principles,
+                        exploring menu complexity, the organization of navigation options,
+                        dropdown menu design, and the importance of interactive feedback.
                     </p>
                 </article>
 
             </div>
 
-            <div class="full-image">
-                <img src="photos/research.jpg"
-                     alt="Research findings, notes, or user research materials">
-                <p class="image-caption">
-                    <!--Add a caption explaining what this image shows.-->
+            <div class="research-feature">
+
+                <div class="section-copy">
+                    <h3>Website Audit & Structural Analysis</h3>
+                    <p>
+                        Using Screaming Frog, we examined the website's internal structure
+                        and identified broken links. This initial audit helped us better
+                        understand how the website was connected and where potential
+                        structural issues existed.
+                    </p>
+                </div>
+
+                <div class="case-image">
+                    <!-- Replace with a Screaming Frog screenshot -->
+                    <img src="photos/screaming-frog.jpg"
+                         alt="Screaming Frog website audit results">
+                </div>
+
+            </div>
+
+            <div class="research-feature reverse-layout">
+
+                <div class="section-copy">
+                    <h3>Mapping the Navigation Hierarchy</h3>
+                    <p>
+                        To further investigate the navigation structure, we documented the
+                        first through fourth levels of navigation in a Google Sheets
+                        spreadsheet. This provided a clearer picture of how content was
+                        distributed throughout the website and allowed us to examine the
+                        relationships between navigation categories and their subcategories.
+                    </p>
+                </div>
+
+                <div class="case-image">
+                    <!-- Replace with your actual hierarchy spreadsheet screenshot -->
+                    <img src="photos/navigation-hierarchy.jpg"
+                         alt="Google Sheets navigation hierarchy documenting four levels of website navigation">
+                </div>
+
+            </div>
+
+            <div class="research-feature">
+
+                <div class="section-copy">
+                    <h3>UX Research & Best Practices</h3>
+                    <p>
+                        Alongside our website audit, we conducted extensive research into
+                        established website navigation principles. We explored topics such
+                        as menu complexity, the appropriate organization and number of
+                        navigation options, dropdown menu design, and the importance of
+                        interactive feedback.
+                    </p>
+
+                    <p>
+                        We wanted to better understand how navigation design could support
+                        users in finding information efficiently while providing clear
+                        visual cues and a sense of confidence as they interacted with
+                        the website.
+                    </p>
+                </div>
+
+                <div class="case-image">
+                    <!-- Replace with screenshots of research notes or reference material -->
+                    <img src="photos/ux-research.jpg"
+                         alt="Research notes and website navigation design principles">
+                </div>
+
+            </div>
+
+            <div class="section-intro">
+                <p>
+                    Rather than conducting formal user testing, our initial assessment
+                    combined independent evaluation, structural analysis, and UX research
+                    to establish a foundation for our redesign decisions.
                 </p>
             </div>
 
@@ -494,3 +663,4 @@
 
 </body>
 </html>
+
