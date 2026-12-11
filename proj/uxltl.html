@@ -1,88 +1,112 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
+    <title>Event App Case Study | Micayla Stern</title>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Project Case Study | Micayla Stern</title>
-
-    <meta name="description"
-        content="An in-depth look at my design process, research, and project development.">
+    <meta name="description" content="Explore my event app UX design case study, from research and user flows to final designs.">
 
     <!-- Shared Portfolio Styles -->
-    <link rel="stylesheet" href="../ss/style.css">
+    <link href="../ss/style.css" rel="stylesheet">
 
     <!-- Case Study Styles -->
-    <link rel="stylesheet" href="../ss/casestudy.css">
+    <link href="../ss/ltl.css" rel="stylesheet">
+
+    
 </head>
 
-<body>
+<body class="case-study-page event-app-page">
 
-    <!-- ========================================
-         NAVIGATION
-    ======================================== -->
-
+    <!-- NAVIGATION -->
     <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-logo" href="../index.html">MS.</a>
 
-        <a href="../index.html" class="nav-logo">MS.</a>
-
-        <div class="nav-links">
-            <a href="../index.html">Home</a>
-            <a href="../projects.html" class="active">Projects</a>
-            <a href="../resume.html">Resume</a>
-            <a href="../contact.html">Contact</a>
-        </div>
-
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a class="current" href="../projects.html">Projects</a></li>
+            <li><a href="../resume.html">Resume</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+        </ul>
     </nav>
 
 
-    <main class="case-study-page">
+    <main>
 
         <!-- ========================================
-             1. PROJECT HERO
+             01. PROJECT OVERVIEW
         ======================================== -->
 
-        <section class="case-hero">
+        <section class="event-section overview-section">
 
-            <div class="case-hero-content">
-
-                <a href="uxproj.html" class="back-link">
-                    ← Back to Projects
-                </a>
-
-                <p class="eyebrow">PROJECT CASE STUDY</p>
-
-                <h1>Louder Than Life App Rework</h1>
-
-                <p class="case-hero-description">
-                     <!-- A short introduction to your project. Explain what
-                    you created, who it was designed for, and what
-                    problem you were hoping to solve. -->
+            <div class="section-heading">
+                <p class="eyebrow">01 / THE PROJECT</p>
+                <h1>Louder Than Life App Redesign</h1>
+                <p class="section-intro">
+                    o	Taking a fan’s perspective, I explored how additional app features 
+                    could make the Louder Than Life experience even better. From improving 
+                    accessibility throughout the festival grounds to enhancing features that 
+                    are already part of the event, I identified opportunities to make navigating, 
+                    planning, and enjoying the festival easier for everyone. The goal was to build
+                     on what makes Louder Than Life special while creating a more connected and
+                      inclusive experience for its attendees.
                 </p>
-
-                <div class="case-tags">
-                    <span>UX Design</span>
-                    <!-- <span>UI Design</span> -->
-                    <span>Research</span>
-                </div>
-
             </div>
+                <!--<div class="figma-link-container">
+                    <a
+                        href="https://www.figma.com/design/XOCebAlegEjuGGKSNNJQTQ/Wireframes?node-id=0-1&t=mOrybrcBjDl5DoJY-1"
+                        class="figma-button"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="View the event app design in Figma (opens in a new tab)"
+                    >
+                        View Figma File
+                        <span aria-hidden="true">↗</span>
+                    </a>
+                </div> -->
+            <!-- Finalized Wireframes -->
+            <div class="wireframe-showcase">
 
-            <div class="case-hero-image">
-                <!-- Replace with your project hero image -->
-                <img src="photos/hero.jpg"
-                     alt="Preview of the completed project">
+                
+
+                <div class="wireframe-gallery">
+
+                    <figure>
+                        <img src="../photos/LTL_homepage.png"
+                             alt="First finalized event app wireframe">
+                        <figcaption>Wireframe 01</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="../photos/LTL_lineup.png"
+                             alt="Second finalized event app wireframe">
+                        <figcaption>Wireframe 02</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="../photos/LTL_gallery.png"
+                             alt="Third finalized event app wireframe">
+                        <figcaption>Wireframe 03</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="../photos/LTL_map.png"
+                             alt="Fourth finalized event app wireframe">
+                        <figcaption>Wireframe 04</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="../photos/LTL_foodmenu.png"
+                             alt="Fifth finalized event app wireframe">
+                        <figcaption>Wireframe 05</figcaption>
+                    </figure>
+
+                </div>
             </div>
 
         </section>
-
-
-        <!-- ========================================
-             2. PROJECT OVERVIEW
-        ======================================== -->
-
+        
         <section class="case-section overview-section">
 
             <div class="section-heading">
@@ -96,15 +120,19 @@
                     <h3>Getting to Know the Project</h3>
 
                     <p>
-                        <!--Introduce the project in more detail. Discuss
-                        the purpose behind it, the initial idea, and
-                        the circumstances that led to its creation. -->
+                        Throughout this project, I followed a structured design process 
+                        to ensure each decision was grounded in research. I began by evaluating 
+                        Louder Than Life’s existing app to identify what was working well, where 
+                        improvements could be made, and which features were missing. I then 
+                        conducted a competitive analysis, comparing the festival’s app with others, 
+                        such as Coachella’s, to explore useful features and opportunities for improvement.
                     </p>
 
                     <p>
-                        <!--This is a good place to explain why the
-                        project matters and what you hoped to
-                        accomplish through your work.-->
+                        Once I had identified the features I wanted to incorporate, I created user 
+                        flow diagrams to map out how attendees would navigate the app and to help guide 
+                        my information architecture. With that foundation in place, I moved into wireframing, 
+                        keeping the designs simple, intuitive, and closely aligned with the findings from my research.
                     </p>
                 </div>
 
@@ -112,22 +140,22 @@
 
                     <div class="detail-item">
                         <h4>My Role</h4>
-                        <p>UX Designer</p>
+                        <p>UX & UI Designer</p>
                     </div>
 
                     <div class="detail-item">
-                        <h4>Timeline</h4>
-                        <p>Insert Project Timeline</p>
+                        <h4>Collaboration</h4>
+                        <p>Solo Project</p>
                     </div>
 
                     <div class="detail-item">
                         <h4>Tools</h4>
-                        <p><!--Figma, HTML, CSS, etc.--></p>
+                        <p>Figma</p>
                     </div>
 
                     <div class="detail-item">
                         <h4>Project Type</h4>
-                        <p><!--Academic / Personal / Professional--></p>
+                        <p>Academic</p>
                     </div>
 
                 </div>
@@ -136,222 +164,232 @@
 
         </section>
 
-
         <!-- ========================================
-             3. THE PROBLEM
+             02. RESEARCH
         ======================================== -->
 
-        <section class="case-section problem-section">
+        <section class="event-section research-section">
 
             <div class="section-heading">
-                <p class="eyebrow">02 / THE CHALLENGE</p>
+                <p class="eyebrow">02 / RESEARCH & DISCOVERY</p>
                 <h2>Understanding the Problem</h2>
-            </div>
-
-            <div class="text-image-layout">
-
-                <div class="section-copy">
-                    <h3>What Needed to Be Solved?</h3>
-
-                    <p>
-                        <!--Describe the problem your project was
-                        designed to address. What wasn't working?
-                        What was missing? What opportunities did
-                        you identify?-->
-                    </p>
-
-                    <p>
-                        <!-- Explain the reasoning behind the project
-                        and the challenges you wanted to overcome. -->
-                    </p>
-
-                    <h3>Project Goals</h3>
-
-                    <ul class="case-list">
-                        <!--<li>First project goal goes here.</li>
-                        <li>Second project goal goes here.</li>
-                        <li>Third project goal goes here.</li>-->
-                    </ul>
-                </div>
-
-                <div class="case-image">
-                    <img src="photos/research.jpg"
-                         alt="Research or project inspiration">
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ========================================
-             4. RESEARCH & DISCOVERY
-        ======================================== -->
-
-        <section class="case-section research-section">
-
-            <div class="section-heading">
-                <p class="eyebrow">03 / RESEARCH & DISCOVERY</p>
-                <h2>Research and Discovery</h2>
-            </div>
-
-            <div class="section-intro">
-                <p>
-                    <!--Explain how you approached the research phase.
-                    Discuss the methods you used, the information
-                    you gathered, and how your findings influenced
-                    the direction of the project.-->
+                <p class="section-intro">
+                    Introduce the research process and explain
+                    what you wanted to understand before beginning
+                    the design process.
                 </p>
             </div>
 
             <div class="research-grid">
 
+                <!-- Event App Pain Points -->
                 <article class="research-card">
-                    <span class="card-number">01</span>
-                    <h3>Research Method</h3>
-                    <p>
-                        <!--Describe your research methods, interviews,
-                        surveys, observations, or other discovery
-                        techniques.-->
-                    </p>
+
+                    <img src="../photos/event-pain-points.png"
+                         alt="Research documenting common event app pain points">
+
+                    <div class="research-card-content">
+                        <h3>Event App Pain Points</h3>
+
+                        <p>
+                            Discuss the problems, frustrations, and
+                            opportunities you identified while
+                            researching existing event experiences.
+                        </p>
+                    </div>
+
                 </article>
 
-                <article class="research-card">
-                    <span class="card-number">02</span>
-                    <h3>Key Findings</h3>
-                    <p>
-                        <!--Highlight the most important findings and
-                        discoveries from your research.-->
-                    </p>
-                </article>
 
+                <!-- Competitive Analysis -->
                 <article class="research-card">
-                    <span class="card-number">03</span>
-                    <h3>User Needs</h3>
-                    <p>
-                        <!--Explain what your audience needed and how
-                        those needs shaped your design decisions.-->
-                    </p>
+
+                    <img src="../photos/event-competitive-analysis.png"
+                         alt="Competitive analysis of existing event applications">
+
+                    <div class="research-card-content">
+                        <h3>Competitive Analysis</h3>
+
+                        <p>
+                            Explain which applications you evaluated,
+                            what you learned from them, and how your
+                            findings influenced your design decisions.
+                        </p>
+                    </div>
+
                 </article>
 
             </div>
 
-            <div class="full-image">
-                <img src="photos/research.jpg"
-                     alt="Research findings, notes, or user research materials">
-                <p class="image-caption">
-                    <!--Add a caption explaining what this image shows.-->
+        </section>
+
+
+        <!-- ========================================
+             03. USER FLOWS
+        ======================================== -->
+
+        <section class="event-section user-flow-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">03 / INFORMATION ARCHITECTURE</p>
+                <h2>User Flows</h2>
+                <p class="section-intro">
+                    Explain how you mapped out the experience and
+                    organized the steps users would take to complete
+                    important tasks within the application.
                 </p>
             </div>
 
+            <div class="user-flow-list">
+
+                <!-- User Flow 01 -->
+                <article class="user-flow-item">
+
+                    <div class="user-flow-image">
+                        <img src="../photos/LTL_userflow1.png"
+                             alt="User flow diagram for the first app task">
+                    </div>
+
+                    <div class="user-flow-copy">
+                        <span class="flow-number">01</span>
+                        <h3>First User Flow</h3>
+                        <p>
+                            Describe the purpose of this flow,
+                            the steps involved, and how it supports
+                            the user's experience.
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <!-- User Flow 02 -->
+                <article class="user-flow-item">
+
+                    <div class="user-flow-image">
+                        <img src="../photos/LTL_userflow2.png"
+                             alt="User flow diagram for the second app task">
+                    </div>
+
+                    <div class="user-flow-copy">
+                        <span class="flow-number">02</span>
+                        <h3>Second User Flow</h3>
+                        <p>
+                            Explain the task being completed and
+                            the decisions a user makes along the way.
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <!-- User Flow 03 -->
+                <article class="user-flow-item">
+
+                    <div class="user-flow-image">
+                        <img src="../photos/LTL_userflow3.png"
+                             alt="User flow diagram for the third app task">
+                    </div>
+
+                    <div class="user-flow-copy">
+                        <span class="flow-number">03</span>
+                        <h3>Third User Flow</h3>
+                        <p>
+                            Discuss how this flow helps users
+                            navigate the application and accomplish
+                            their goals.
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <!-- User Flow 04 -->
+                <article class="user-flow-item">
+
+                    <div class="user-flow-image">
+                        <img src="../photos/LTL_userflow4.png"
+                             alt="User flow diagram for the fourth app task">
+                    </div>
+
+                    <div class="user-flow-copy">
+                        <span class="flow-number">04</span>
+                        <h3>Fourth User Flow</h3>
+                        <p>
+                            Describe the final task and any important
+                            design considerations behind it.
+                        </p>
+                    </div>
+
+                </article>
+
+            </div>
+
         </section>
 
 
         <!-- ========================================
-             5. PLANNING & WIREFRAMING
+             04. LOW-FIDELITY DESIGNS
         ======================================== -->
 
-        <section class="case-section planning-section">
+        <section class="event-section lowfi-section">
 
             <div class="section-heading">
-                <p class="eyebrow">04 / PLANNING</p>
-                <h2>Planning and Wireframing</h2>
-            </div>
-
-            <div class="text-image-layout reverse-layout">
-
-                <div class="case-image">
-                    <img src="photos/wireframes.jpg"
-                         alt="Early project wireframes">
-                </div>
-
-                <div class="section-copy">
-                    <h3>From Ideas to Structure</h3>
-
-                    <p>
-                        <!--Discuss how you organized your ideas and
-                        translated research findings into a
-                        structured design.-->
-                    </p>
-
-                    <p>
-                        <!--Explain your information architecture,
-                        user flows, sitemaps, sketches, or
-                        low-fidelity wireframes.-->
-                    </p>
-
-                    <h3>Design Decisions</h3>
-
-                    <p>
-                        <!--Describe why you chose certain layouts,
-                        navigation structures, and content
-                        arrangements.-->
-                    </p>
-                </div>
-
-            </div>
-
-            <div class="image-gallery">
-
-                <div class="gallery-image">
-                    <img src="photos/wireframes.jpg"
-                         alt="First wireframe example">
-                    <p>Early Wireframes</p>
-                </div>
-
-                <div class="gallery-image">
-                    <img src="photos/design.jpg"
-                         alt="Second design example">
-                    <p>Design Iterations</p>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ========================================
-             6. DESIGN & DEVELOPMENT
-        ======================================== -->
-
-        <section class="case-section design-section">
-
-            <div class="section-heading">
-                <p class="eyebrow">05 / DESIGN PROCESS</p>
-                <h2>Bringing the Vision to Life</h2>
-            </div>
-
-            <div class="section-intro">
-                <p>
-                    <!--This is where you walk through the process of
-                    turning your initial ideas into a more
-                    developed solution. Discuss your visual
-                    decisions, iterations, and implementation.-->
+                <p class="eyebrow">04 / IDEATION</p>
+                <h2>Low-Fidelity Designs</h2>
+                <p class="section-intro">
+                    Introduce your early design explorations and
+                    explain how you began translating your ideas
+                    into a visual structure.
                 </p>
             </div>
 
-            <div class="design-feature">
+            <div class="lowfi-grid">
 
-                <div class="design-feature-image">
-                    <img src="photos/design.jpg"
-                         alt="Design development and iterations">
-                </div>
+                <article class="lowfi-item">
+                    <img src="../photos/event-lowfi-1.png"
+                         alt="First low-fidelity app design">
+                    <div class="lowfi-copy">
+                        <h3>Design 01</h3>
+                        <p>Explain the layout and decisions behind this design.</p>
+                    </div>
+                </article>
 
-                <div class="design-feature-copy">
-                    <h3>Visual Design and Iteration</h3>
+                <article class="lowfi-item">
+                    <img src="../photos/event-lowfi-2.png"
+                         alt="Second low-fidelity app design">
+                    <div class="lowfi-copy">
+                        <h3>Design 02</h3>
+                        <p>Explain the layout and decisions behind this design.</p>
+                    </div>
+                </article>
 
-                    <p>
-                        <!--Explain your approach to typography,
-                        color, spacing, imagery, layout, and
-                        visual hierarchy.-->
-                    </p>
+                <article class="lowfi-item">
+                    <img src="../photos/event-lowfi-3.png"
+                         alt="Third low-fidelity app design">
+                    <div class="lowfi-copy">
+                        <h3>Design 03</h3>
+                        <p>Explain the layout and decisions behind this design.</p>
+                    </div>
+                </article>
 
-                    <p>
-                        <!--Include any challenges you encountered
-                        and how you adjusted your designs along
-                        the way.-->
-                    </p>
-                </div>
+                <article class="lowfi-item">
+                    <img src="../photos/event-lowfi-4.png"
+                         alt="Fourth low-fidelity app design">
+                    <div class="lowfi-copy">
+                        <h3>Design 04</h3>
+                        <p>Explain the layout and decisions behind this design.</p>
+                    </div>
+                </article>
+
+                <article class="lowfi-item">
+                    <img src="../photos/event-lowfi-5.png"
+                         alt="Fifth low-fidelity app design">
+                    <div class="lowfi-copy">
+                        <h3>Design 05</h3>
+                        <p>Explain the layout and decisions behind this design.</p>
+                    </div>
+                </article>
 
             </div>
 
@@ -359,52 +397,103 @@
 
 
         <!-- ========================================
-             7. FINAL SOLUTION
+             05. FINAL DESIGNS
         ======================================== -->
 
-        <section class="case-section solution-section">
+        <section class="event-section final-design-section">
 
             <div class="section-heading">
-                <p class="eyebrow">06 / THE FINAL PRODUCT</p>
-                <h2>The Final Solution</h2>
-            </div>
-
-            <div class="section-intro">
-                <p>
-                    <!--Introduce the completed project. Explain how
-                    your final solution addresses the original
-                    problem and fulfills the goals established
-                    at the beginning.-->
+                <p class="eyebrow">05 / THE FINAL PRODUCT</p>
+                <h2>Final Designs</h2>
+                <p class="section-intro">
+                    Introduce the completed application and highlight
+                    the design features that bring the experience
+                    together.
                 </p>
             </div>
 
-            <div class="final-showcase">
-                <img src="photos/final-project.jpg"
-                     alt="Final completed project showcase">
-            </div>
 
-            <div class="text-image-layout">
+            <div class="final-feature-list">
 
-                <div class="section-copy">
-                    <h3>Key Features</h3>
+                <!-- Feature 01 -->
+                <article class="final-feature">
 
-                    <p>
-                        <!--Walk through the most important features
-                        of your finished project. Explain what
-                        they do and why they were included.-->
-                    </p>
+                    <div class="final-feature-copy">
+                        <span class="feature-number">01</span>
+                        <h3>Lineup Information</h3>
+                        <p>
+                            Explain the purpose of this feature,
+                            how it works, and why it is important
+                            to the overall experience.
+                        </p>
+                    </div>
 
-                    <p>
-                        <!--You can also discuss accessibility,
-                        responsiveness, usability, and other
-                        important design considerations.-->
-                    </p>
-                </div>
+                    <div class="final-feature-image">
+                        <img src="../photos/LTL_lineup2.png"
+                             alt="First final event app design feature">
+                    </div>
 
-                <div class="case-image">
-                    <img src="photos/design.jpg"
-                         alt="A closer look at a final project feature">
-                </div>
+                </article>
+
+
+                <!-- Feature 02 -->
+                <article class="final-feature">
+
+                    <div class="final-feature-copy">
+                        <span class="feature-number">02</span>
+                        <h3>Photo Gallery with Friends</h3>
+                        <p>
+                            Describe the design decisions and
+                            functionality showcased in this section.
+                        </p>
+                    </div>
+
+                    <div class="final-feature-image">
+                        <img src="../photos/LTL_gallery2.png"
+                             alt="Second final event app design feature">
+                    </div>
+
+                </article>
+
+
+                <!-- Feature 03 -->
+                <article class="final-feature">
+
+                    <div class="final-feature-copy">
+                        <span class="feature-number">03</span>
+                        <h3>Interactive Map</h3>
+                        <p>
+                            Discuss how this feature contributes
+                            to the user's experience.
+                        </p>
+                    </div>
+
+                    <div class="final-feature-image">
+                        <img src="../photos/LTL_map2.png"
+                             alt="Third final event app design feature">
+                    </div>
+
+                </article>
+
+
+                <!-- Feature 04 -->
+                <article class="final-feature">
+
+                    <div class="final-feature-copy">
+                        <span class="feature-number">04</span>
+                        <h3>Online Ordering</h3>
+                        <p>
+                            Highlight the final feature and
+                            explain the thinking behind it.
+                        </p>
+                    </div>
+
+                    <div class="final-feature-image">
+                        <img src="../photos/LTL_foodmenu2.png"
+                             alt="Fourth final event app design feature">
+                    </div>
+
+                </article>
 
             </div>
 
@@ -412,85 +501,39 @@
 
 
         <!-- ========================================
-             8. REFLECTION
+             06. REFLECTION
         ======================================== -->
 
-        <section class="case-section reflection-section">
+        <section class="event-section reflection-section">
 
             <div class="section-heading">
-                <p class="eyebrow">07 / LOOKING BACK</p>
-                <h2>Reflection and Takeaways</h2>
+                <p class="eyebrow">06 / LOOKING BACK</p>
+                <h2>Reflection</h2>
             </div>
 
             <div class="reflection-content">
-
-                <h3>What I Learned</h3>
-
                 <p>
-                   <!-- Reflect on your experience throughout the
-                    project. What did you learn? What skills
-                    did you develop? What surprised you?-->
+                    Reflect on what you learned throughout this
+                    project, the challenges you faced, and how
+                    this experience influenced your approach
+                    to design.
                 </p>
-
-                <h3>Challenges and Growth</h3>
-
-                <p>
-                    <!--Discuss any challenges you faced and how
-                    you worked through them. Explain how the
-                    experience helped you grow as a designer.-->
-                </p>
-
-                <h3>What I Would Do Differently</h3>
-
-                <p>
-                    <!--If you had the opportunity to revisit this
-                    project, what would you change, improve,
-                    or explore further?-->
-                </p>
-
             </div>
-
-        </section>
-
-
-        <!-- ========================================
-             9. NEXT PROJECT
-        ======================================== -->
-
-        <section class="next-project-section">
-
-            <p class="eyebrow">THANK YOU FOR READING</p>
-
-            <h2>Interested in Seeing More?</h2>
-
-            <p>
-                Explore more of my work and see what else
-                I've been creating.
-            </p>
-
-            <a href="../projects.html" class="next-project-link">
-                Explore My Projects →
-            </a>
 
         </section>
 
     </main>
 
 
-    <!-- ========================================
-         FOOTER
-    ======================================== -->
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <a class="footer-logo" href="../index.html">MS.</a>
 
-    <footer class="case-footer">
-        <a href="../index.html" class="footer-logo">MS.</a>
+        <p>© 2026 Micayla Stern. All rights reserved.</p>
 
-        <p>
-            Designed and created by Micayla Stern.
-        </p>
-
-        <a href="../projects.html">Back to Projects ↑</a>
+        <a class="back-to-top" href="#">Back to top ↑</a>
     </footer>
-
 
 </body>
 </html>
+

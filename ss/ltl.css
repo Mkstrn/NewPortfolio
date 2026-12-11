@@ -1,0 +1,632 @@
+
+/* ========================================
+   EVENT APP CASE STUDY
+   1. ROOT VARIABLES
+======================================== */
+
+:root {
+    --event-blue: #6B7C98;
+    --event-dark: #5E5653;
+    --event-tan: #AB978C;
+    --event-paper: #F7F5F2;
+    --event-alt: #EEF0F2;
+    --event-text: #353535;
+    --event-muted: #66666A;
+
+    --event-radius: 8px;
+    --event-border: 1px solid rgba(94, 86, 83, 0.18);
+    --event-shadow: 0 8px 24px rgba(53, 53, 53, 0.08);
+}
+
+
+/* ========================================
+   2. GENERAL PAGE STYLES
+======================================== */
+
+.event-app-page {
+    background: var(--event-paper);
+}
+
+.event-app-page main {
+    width: 100%;
+}
+
+.event-section {
+    padding: clamp(4rem, 7vw, 7rem)
+               clamp(1.25rem, 7vw, 6.5rem);
+}
+
+.event-section:nth-child(even) {
+    background-color: var(--event-alt);
+}
+
+.event-section .section-heading {
+    max-width: 850px;
+    margin-bottom: 3rem;
+}
+
+.event-section .section-heading h1,
+.event-section .section-heading h2 {
+    color: var(--event-dark);
+    font-family: var(--font-heading);
+    font-weight: 400;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.event-section .section-intro {
+    max-width: 720px;
+    color: var(--event-muted);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   3. SUBSECTION HEADINGS
+======================================== */
+
+.subsection-heading {
+    margin-bottom: 1.75rem;
+}
+
+.subsection-heading h2 {
+    color: var(--event-dark);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+}
+
+.subsection-heading p {
+    color: var(--event-muted);
+    font-size: 0.9rem;
+}
+
+
+/* ========================================
+   4. PROJECT OVERVIEW
+======================================== */
+
+.overview-section {
+    background-color: var(--event-paper);
+}
+
+.overview-section .section-heading {
+    max-width: 950px;
+}
+
+.overview-section .eyebrow {
+    color: var(--event-blue);
+}
+
+
+/* FINALIZED WIREFRAMES */
+
+.wireframe-showcase {
+    margin-top: 4rem;
+}
+
+
+/* ========================================
+   FINALIZED MOBILE WIREFRAMES
+======================================== */
+
+.wireframe-gallery {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: start;
+    gap: clamp(1rem, 2.5vw, 2rem);
+}
+
+.wireframe-gallery figure {
+    min-width: 0;
+    margin: 0;
+    padding: 1rem;
+    background-color: #FFFFFF;
+    border: var(--event-border);
+    border-radius: var(--event-radius);
+    box-shadow: var(--event-shadow);
+}
+
+.wireframe-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 9 / 19.5;
+    object-fit: contain;
+    object-position: center;
+}
+
+.wireframe-gallery figcaption {
+    margin-top: 1rem;
+    color: var(--event-dark);
+    font-family: var(--font-nav);
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+
+/* ========================================
+   5. RESEARCH
+======================================== */
+
+.research-section {
+    background-color: var(--event-alt);
+}
+
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(1.5rem, 4vw, 3rem);
+}
+
+.research-card {
+    min-width: 0;
+}
+
+.research-card > img {
+    width: 100%;
+    height: 330px;
+    padding: 1rem;
+    background-color: white;
+    border: var(--event-border);
+    border-radius: var(--event-radius);
+    object-fit: contain;
+}
+
+.research-card-content {
+    padding: 1.5rem 0.25rem;
+}
+
+.research-card-content h3 {
+    margin-bottom: 0.75rem;
+    color: var(--event-dark);
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.research-card-content p {
+    max-width: 600px;
+    color: var(--event-muted);
+    font-size: 0.92rem;
+}
+
+
+/* ========================================
+   USER FLOWS
+======================================== */
+
+.user-flow-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px;
+    align-items: start;
+}
+
+.user-flow-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.user-flow-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 24px;
+}
+
+/* Keeps diagrams proportional while limiting their height */
+
+.user-flow-image img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-height: 450px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* Placeholder sizing */
+
+.user-flow-image .image-placeholder {
+    width: min(100%, 260px);
+    height: 450px;
+    min-height: 0;
+}
+
+.user-flow-copy {
+    width: 100%;
+    text-align: left;
+}
+
+/* Responsive layout */
+
+@media (max-width: 800px) {
+    .user-flow-list {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .user-flow-image img {
+        max-height: 400px;
+    }
+
+    .user-flow-image .image-placeholder {
+        height: 400px;
+    }
+}
+
+/* ========================================
+   7. LOW-FIDELITY DESIGNS
+======================================== */
+
+.lowfi-section {
+    background-color: var(--event-alt);
+}
+
+.lowfi-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: start;
+    gap: 1.25rem;
+}
+
+.lowfi-item {
+    min-width: 0;
+}
+
+.lowfi-item > img {
+    width: 100%;
+    height: 300px;
+    padding: 0.85rem;
+    background-color: white;
+    border: var(--event-border);
+    border-radius: var(--event-radius);
+    object-fit: contain;
+}
+
+.lowfi-copy {
+    padding-top: 1rem;
+}
+
+.lowfi-copy h3 {
+    margin-bottom: 0.5rem;
+    color: var(--event-dark);
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+.lowfi-copy p {
+    color: var(--event-muted);
+    font-size: 0.82rem;
+    line-height: 1.65;
+}
+
+
+/* ========================================
+   8. FINAL DESIGNS
+======================================== */
+
+.final-design-section {
+    background-color: var(--event-paper);
+}
+
+.final-feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.final-feature {
+    display: grid;
+    grid-template-columns: minmax(260px, 0.75fr) minmax(0, 1.25fr);
+    align-items: center;
+    gap: clamp(2rem, 6vw, 6rem);
+    padding-bottom: 4rem;
+    border-bottom: var(--event-border);
+}
+
+.final-feature:nth-child(even) {
+    grid-template-columns: minmax(0, 1.25fr) minmax(260px, 0.75fr);
+}
+
+.final-feature:nth-child(even) .final-feature-copy {
+    order: 2;
+}
+
+.final-feature-copy {
+    max-width: 470px;
+}
+
+.feature-number {
+    display: inline-block;
+    margin-bottom: 0.9rem;
+    color: var(--event-blue);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}
+
+.final-feature-copy h3 {
+    margin-bottom: 1rem;
+    color: var(--event-dark);
+    font-size: clamp(1.6rem, 3vw, 2.3rem);
+    font-weight: 400;
+}
+
+.final-feature-copy p {
+    color: var(--event-muted);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+.final-feature-image {
+    min-width: 0;
+    padding: 1.25rem;
+    background-color: var(--event-alt);
+    border-radius: var(--event-radius);
+}
+
+.final-feature-image img {
+    width: 100%;
+    max-height: 620px;
+    object-fit: contain;
+}
+
+
+/* ========================================
+   9. REFLECTION
+======================================== */
+
+.reflection-section {
+    background-color: var(--event-alt);
+}
+
+.reflection-section .section-heading {
+    margin-bottom: 1.5rem;
+}
+
+.reflection-content {
+    max-width: 850px;
+}
+
+.reflection-content p {
+    color: var(--event-muted);
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+
+/* ========================================
+   10. RESPONSIVE DESIGN
+======================================== */
+
+/* Laptops and smaller desktops */
+@media (max-width: 1100px) {
+
+    .wireframe-gallery {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .lowfi-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .lowfi-item:nth-child(4),
+    .lowfi-item:nth-child(5) {
+        margin-top: 0.5rem;
+    }
+}
+
+
+/* Tablets */
+@media (max-width: 800px) {
+
+    .research-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .research-card > img {
+        height: 380px;
+    }
+
+    .user-flow-item,
+    .user-flow-item:nth-child(even) {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .user-flow-item:nth-child(even) .user-flow-image {
+        order: 0;
+    }
+
+    .user-flow-copy {
+        max-width: 100%;
+    }
+
+    .final-feature,
+    .final-feature:nth-child(even) {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .final-feature:nth-child(even) .final-feature-copy {
+        order: 0;
+    }
+
+    .final-feature-copy {
+        max-width: 100%;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .event-section {
+        padding: 3.5rem 1.25rem;
+    }
+
+    .event-section .section-heading {
+        margin-bottom: 2rem;
+    }
+
+    .wireframe-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.85rem;
+    }
+
+    .wireframe-gallery img {
+        height: 200px;
+    }
+
+    .research-card > img {
+        height: 280px;
+    }
+
+    .lowfi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem 0.85rem;
+    }
+
+    .lowfi-item > img {
+        height: 230px;
+    }
+
+    .user-flow-list {
+        gap: 2.5rem;
+    }
+
+    .user-flow-image,
+    .final-feature-image {
+        padding: 0.75rem;
+    }
+
+    .final-feature-list {
+        gap: 2.5rem;
+    }
+
+    .final-feature {
+        padding-bottom: 2.5rem;
+    }
+}
+
+
+/* Very small screens */
+@media (max-width: 390px) {
+
+    .wireframe-gallery,
+    .lowfi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wireframe-gallery img {
+        height: 250px;
+    }
+
+    .lowfi-item > img {
+        height: 280px;
+    }
+}
+
+
+
+
+/* ========================================
+   PROJECT OVERVIEW
+   MSU ATHLETICS MATCHING STYLE
+======================================== */
+
+.overview-section {
+    background-color: var(--case-paper-alt);
+    padding: clamp(3rem, 6vw, 5rem);
+}
+
+.overview-layout {
+    display: grid;
+    grid-template-columns: 1.3fr 0.9fr;
+    gap: clamp(2rem, 6vw, 5rem);
+    align-items: start;
+    margin-top: 2rem;
+}
+
+/* Introduction text */
+
+.overview-intro {
+    min-width: 0;
+}
+
+.overview-intro h3 {
+    font-size: 1.5rem;
+    margin: 0 0 1.2rem;
+    color: var(--case-dark);
+}
+
+.overview-intro p {
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0 0 1.2rem;
+    color: var(--case-dark);
+}
+
+/* Project detail cards */
+
+.project-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    align-content: start;
+    min-width: 0;
+}
+
+.detail-item {
+    display: block;
+    min-width: 0;
+    padding: 1.4rem;
+
+    background-color: var(--case-paper);
+    border: 1px solid rgba(94, 86, 83, 0.18);
+    border-radius: var(--case-radius);
+
+    box-shadow: 0 8px 24px rgba(53, 53, 53, 0.06);
+}
+
+.detail-item h4 {
+    font-family: 'Epunda Slab', serif;
+    font-size: 1rem;
+    margin: 0 0 0.6rem;
+    color: var(--case-blue);
+}
+
+.detail-item p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin: 0;
+    color: var(--case-dark);
+    overflow-wrap: anywhere;
+}
+
+/* Responsive */
+
+@media (max-width: 800px) {
+    .overview-section {
+        padding: 3rem 1.5rem;
+    }
+
+    .overview-layout {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 500px) {
+    .project-details {
+        grid-template-columns: 1fr;
+    }
+}
